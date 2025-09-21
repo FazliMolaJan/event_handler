@@ -1,0 +1,486 @@
+{
+  "timestamp": "2025-09-17T17:17:48.393Z",
+  "receivedAt": "2025-09-17T17:17:48.397Z",
+  "logData": {
+    "events": [
+      {
+        "timestamp": "2024-06-01T12:00:00Z",
+        "event_type": "motion_detected",
+        "camera_id": "cam_01",
+        "description": "Motion detected in the living room."
+      },
+      {
+        "timestamp": "2024-06-01T12:05:00Z",
+        "event_type": "door_opened",
+        "camera_id": "cam_02",
+        "description": "Front door opened."
+      },
+      {
+        "timestamp": "2024-06-01T12:10:00Z",
+        "event_type": "alarm_triggered",
+        "camera_id": "cam_03",
+        "description": "Alarm triggered in the garage."
+      }
+    ]
+  }
+},
+{
+  "timestamp": "2025-09-17T17:25:49.056Z",
+  "receivedAt": "2025-09-17T17:25:49.058Z",
+  "logData": {
+    "timestamp": "2025-09-16T18:37:52.434Z",
+    "receivedAt": "2025-09-16T18:38:13.534Z",
+    "logData": {
+      "timestamp": "2025-09-11T08:29:49.816Z",
+      "receivedAt": "2025-09-11T08:29:49.818Z",
+      "event": {
+        "method": "OnEventNotify",
+        "params": {
+          "sendTime": "2025-09-11T12:29:51+04:00",
+          "ability": "event_face_match",
+          "events": [
+            {
+              "eventId": "A6EB8B235EA0446F88F7EF0391FF348E",
+              "srcIndex": "188",
+              "srcType": "Shees-ENTRY",
+              "srcName": "ENTRY",
+              "eventType": 131659,
+              "status": 0,
+              "happenTime": "2025-09-11T12:29:51+04:00",
+              "data": {
+                "dataType": "faceMatch",
+                "alarmResult": {
+                  "faces": {
+                    "identify": {
+                      "candidate": {
+                        "human_id": "EMP001",
+                        "blacklist_id": "-1",
+                        "human_data": {
+                          "face_pic_url": ""
+                        },
+                        "reserve_field": {
+                          "name": ""
+                        },
+                        "similarity": 1
+                      }
+                    },
+                    "URL": "Dev://picture/Streaming/tracks/103/?name=ch00001_0400a590004dd7614000281400002c42c01051d82695b2004c00&size=164160&DEVICE=2&TYPE=0&VSM=0",
+                    "faceRect": {
+                      "height": 0.07000000029802322,
+                      "width": 0.04100000113248825,
+                      "x": 0.453000009059906,
+                      "y": 0.05700000002980232
+                    },
+                    "age": {
+                      "ageGroup": 7
+                    },
+                    "gender": {
+                      "value": 1
+                    },
+                    "temperature": {
+                      "temperatureData": 0,
+                      "temperatureStatus": -1
+                    },
+                    "mask": {
+                      "wearMaskStatus": 2
+                    }
+                  },
+                  "targetAttrs": {
+                    "cameraIndexCode": "35",
+                    "faceTime": "2025-09-11T12:29:51+04:00"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "isHistory": 0
+      }
+    }
+  }
+},
+{
+  "timestamp": "2025-09-17T17:28:17.545Z",
+  "receivedAt": "2025-09-17T17:28:17.547Z",
+  "logData": {
+    "timestamp": "2025-09-16T18:37:52.434Z",
+    "receivedAt": "2025-09-16T18:38:13.534Z",
+    "logData": {
+      "timestamp": "2025-09-11T08:29:49.816Z",
+      "receivedAt": "2025-09-11T08:29:49.818Z",
+      "logData": {
+        "method": "OnEventNotify",
+        "params": {
+          "sendTime": "2025-09-11T12:29:51+04:00",
+          "ability": "event_face_match",
+          "events": [
+            {
+              "eventId": "A6EB8B235EA0446F88F7EF0391FF348E",
+              "srcIndex": "188",
+              "srcType": "Shees-ENTRY",
+              "srcName": "ENTRY",
+              "eventType": 131659,
+              "status": 0,
+              "happenTime": "2025-09-11T12:29:51+04:00",
+              "data": {
+                "dataType": "faceMatch",
+                "alarmResult": {
+                  "faces": {
+                    "identify": {
+                      "candidate": {
+                        "human_id": "EMP001",
+                        "blacklist_id": "-1",
+                        "human_data": {
+                          "face_pic_url": ""
+                        },
+                        "reserve_field": {
+                          "name": ""
+                        },
+                        "similarity": 1
+                      }
+                    },
+                    "URL": "Dev://picture/Streaming/tracks/103/?name=ch00001_0400a590004dd7614000281400002c42c01051d82695b2004c00&size=164160&DEVICE=2&TYPE=0&VSM=0",
+                    "faceRect": {
+                      "height": 0.07000000029802322,
+                      "width": 0.04100000113248825,
+                      "x": 0.453000009059906,
+                      "y": 0.05700000002980232
+                    },
+                    "age": {
+                      "ageGroup": 7
+                    },
+                    "gender": {
+                      "value": 1
+                    },
+                    "temperature": {
+                      "temperatureData": 0,
+                      "temperatureStatus": -1
+                    },
+                    "mask": {
+                      "wearMaskStatus": 2
+                    }
+                  },
+                  "targetAttrs": {
+                    "cameraIndexCode": "35",
+                    "faceTime": "2025-09-11T12:29:51+04:00"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "isHistory": 0
+      }
+    }
+  }
+},
+{
+  "timestamp": "2025-09-17T17:34:13.450Z",
+  "receivedAt": "2025-09-17T17:34:13.454Z",
+  "logData": {
+    "timestamp": "2025-09-16T18:37:52.434Z",
+    "receivedAt": "2025-09-16T18:38:13.534Z",
+    "logData": {
+      "timestamp": "2025-09-11T08:29:49.816Z",
+      "receivedAt": "2025-09-11T08:29:49.818Z",
+      "event": {
+        "method": "OnEventNotify",
+        "params": {
+          "sendTime": "2025-09-11T12:29:51+04:00",
+          "ability": "event_face_match",
+          "events": [
+            {
+              "eventId": "A6EB8B235EA0446F88F7EF0391FF348E",
+              "srcIndex": "188",
+              "srcType": "Shees-ENTRY",
+              "srcName": "ENTRY",
+              "eventType": 131659,
+              "status": 0,
+              "happenTime": "2025-09-11T12:29:51+04:00",
+              "data": {
+                "dataType": "faceMatch",
+                "alarmResult": {
+                  "faces": {
+                    "identify": {
+                      "candidate": {
+                        "human_id": "EMP001",
+                        "blacklist_id": "-1",
+                        "human_data": {
+                          "face_pic_url": ""
+                        },
+                        "reserve_field": {
+                          "name": ""
+                        },
+                        "similarity": 1
+                      }
+                    },
+                    "URL": "Dev://picture/Streaming/tracks/103/?name=ch00001_0400a590004dd7614000281400002c42c01051d82695b2004c00&size=164160&DEVICE=2&TYPE=0&VSM=0",
+                    "faceRect": {
+                      "height": 0.07000000029802322,
+                      "width": 0.04100000113248825,
+                      "x": 0.453000009059906,
+                      "y": 0.05700000002980232
+                    },
+                    "age": {
+                      "ageGroup": 7
+                    },
+                    "gender": {
+                      "value": 1
+                    },
+                    "temperature": {
+                      "temperatureData": 0,
+                      "temperatureStatus": -1
+                    },
+                    "mask": {
+                      "wearMaskStatus": 2
+                    }
+                  },
+                  "targetAttrs": {
+                    "cameraIndexCode": "35",
+                    "faceTime": "2025-09-11T12:29:51+04:00"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "isHistory": 0
+      }
+    }
+  }
+},
+{
+  "timestamp": "2025-09-17T17:37:09.624Z",
+  "receivedAt": "2025-09-17T17:37:09.626Z",
+  "logData": {
+    "timestamp": "2025-09-16T20:05:20.411Z",
+    "receivedAt": "2025-09-16T20:05:20.412Z",
+    "logData": {
+      "timestamp": "2025-09-16T13:46:14.749Z",
+      "receivedAt": "2025-09-16T13:46:14.750Z",
+      "logData": {
+        "method": "OnEventNotify",
+        "params": {
+          "sendTime": "2025-09-16T17:46:14+04:00",
+          "ability": "event_vss",
+          "events": [
+            {
+              "eventId": "CA514ED8E22B45F0ACC761285601762F",
+              "srcIndex": "4",
+              "srcType": "camera",
+              "srcName": "PARKING-2",
+              "eventType": 131585,
+              "status": 1,
+              "eventLvl": 3,
+              "happenTime": "2025-09-16T17:46:14+04:00"
+            }
+          ]
+        },
+        "isHistory": 0
+      }
+    }
+  }
+},
+{
+  "timestamp": "2025-09-17T17:45:53.747Z",
+  "receivedAt": "2025-09-17T17:45:53.749Z",
+  "logData": {
+    "timestamp": "2025-09-16T18:37:52.434Z",
+    "receivedAt": "2025-09-16T18:38:13.534Z",
+    "logData": {
+      "timestamp": "2025-09-11T08:29:49.816Z",
+      "receivedAt": "2025-09-11T08:29:49.818Z",
+      "event": {
+        "method": "OnEventNotify",
+        "params": {
+          "sendTime": "2025-09-11T12:29:51+04:00",
+          "ability": "event_face_match",
+          "events": [
+            {
+              "eventId": "A6EB8B235EA0446F88F7EF0391FF348E",
+              "srcIndex": "188",
+              "srcType": "Shees-ENTRY",
+              "srcName": "ENTRY",
+              "eventType": 131659,
+              "status": 0,
+              "happenTime": "2025-09-11T12:29:51+04:00",
+              "data": {
+                "dataType": "faceMatch",
+                "alarmResult": {
+                  "faces": {
+                    "identify": {
+                      "candidate": {
+                        "human_id": "EMP001",
+                        "blacklist_id": "-1",
+                        "human_data": {
+                          "face_pic_url": ""
+                        },
+                        "reserve_field": {
+                          "name": ""
+                        },
+                        "similarity": 1
+                      }
+                    },
+                    "URL": "Dev://picture/Streaming/tracks/103/?name=ch00001_0400a590004dd7614000281400002c42c01051d82695b2004c00&size=164160&DEVICE=2&TYPE=0&VSM=0",
+                    "faceRect": {
+                      "height": 0.07000000029802322,
+                      "width": 0.04100000113248825,
+                      "x": 0.453000009059906,
+                      "y": 0.05700000002980232
+                    },
+                    "age": {
+                      "ageGroup": 7
+                    },
+                    "gender": {
+                      "value": 1
+                    },
+                    "temperature": {
+                      "temperatureData": 0,
+                      "temperatureStatus": -1
+                    },
+                    "mask": {
+                      "wearMaskStatus": 2
+                    }
+                  },
+                  "targetAttrs": {
+                    "cameraIndexCode": "35",
+                    "faceTime": "2025-09-11T12:29:51+04:00"
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "isHistory": 0
+      }
+    }
+  }
+},
+{
+  "timestamp": "2025-09-17T17:47:09.741Z",
+  "receivedAt": "2025-09-17T17:47:09.743Z",
+  "logData": {
+    "timestamp": "2025-09-16T20:12:31.220Z",
+    "receivedAt": "2025-09-16T20:12:31.221Z",
+    "logData": {
+      "timestamp": "2025-09-16T13:46:14.749Z",
+      "receivedAt": "2025-09-16T13:46:14.750Z",
+      "logData": {
+        "method": "OnEventNotify",
+        "params": {
+          "sendTime": "2025-09-16T17:46:14+04:00",
+          "ability": "event_vss",
+          "events": [
+            {
+              "eventId": "CA514ED8E22B45F0ACC761285601762F",
+              "srcIndex": "4",
+              "srcType": "camera",
+              "srcName": "PARKING-2",
+              "eventType": 131585,
+              "status": 1,
+              "eventLvl": 3,
+              "happenTime": "2025-09-16T17:46:14+04:00"
+            }
+          ]
+        },
+        "isHistory": 0
+      }
+    }
+  }
+},
+{
+  "timestamp": "2025-09-17T17:51:09.914Z",
+  "receivedAt": "2025-09-17T17:51:09.915Z",
+  "logData": {
+    "timestamp": "2025-09-16T20:22:31.696Z",
+    "receivedAt": "2025-09-16T20:22:31.707Z",
+    "logData": {
+      "timestamp": "2025-09-16T13:46:14.749Z",
+      "receivedAt": "2025-09-16T13:46:14.750Z",
+      "logData": {
+        "method": "OnEventNotify",
+        "params": {
+          "sendTime": "2025-09-16T17:46:14+04:00",
+          "ability": "event_vss",
+          "events": [
+            {
+              "eventId": "CA514ED8E22B45F0ACC761285601762F",
+              "srcIndex": "4",
+              "srcType": "camera",
+              "srcName": "PARKING-2",
+              "eventType": 131596,
+              "status": 1,
+              "eventLvl": 3,
+              "happenTime": "2025-09-16T17:46:14+04:00"
+            }
+          ]
+        },
+        "isHistory": 0
+      }
+    }
+  }
+},
+{
+  "timestamp": "2025-09-17T17:54:52.282Z",
+  "receivedAt": "2025-09-17T17:54:52.283Z",
+  "logData": {
+    "timestamp": "2025-09-16T20:22:31.696Z",
+    "receivedAt": "2025-09-16T20:22:31.707Z",
+    "logData": {
+      "timestamp": "2025-09-16T13:46:14.749Z",
+      "receivedAt": "2025-09-16T13:46:14.750Z",
+      "logData": {
+        "method": "OnEventNotify",
+        "params": {
+          "sendTime": "2025-09-16T17:46:14+04:00",
+          "ability": "event_vss",
+          "events": [
+            {
+              "eventId": "CA514ED8E22B45F0ACC761285601762F",
+              "srcIndex": "4",
+              "srcType": "camera",
+              "srcName": "PARKING-2",
+              "eventType": 131596,
+              "status": 1,
+              "eventLvl": 3,
+              "happenTime": "2025-09-16T17:46:14+04:00"
+            }
+          ]
+        },
+        "isHistory": 0
+      }
+    }
+  }
+},
+{
+  "timestamp": "2025-09-17T17:59:13.367Z",
+  "receivedAt": "2025-09-17T17:59:13.369Z",
+  "logData": {
+    "timestamp": "2025-09-16T20:22:31.696Z",
+    "receivedAt": "2025-09-16T20:22:31.707Z",
+    "logData": {
+      "timestamp": "2025-09-16T13:46:14.749Z",
+      "receivedAt": "2025-09-16T13:46:14.750Z",
+      "logData": {
+        "method": "OnEventNotify",
+        "params": {
+          "sendTime": "2025-09-16T17:46:14+04:00",
+          "ability": "event_vss",
+          "events": [
+            {
+              "eventId": "CA514ED8E22B45F0ACC761285601762F",
+              "srcIndex": "4",
+              "srcType": "camera",
+              "srcName": "PARKING-2",
+              "eventType": 131596,
+              "status": 1,
+              "eventLvl": 3,
+              "happenTime": "2025-09-16T17:46:14+04:00"
+            }
+          ]
+        },
+        "isHistory": 0
+      }
+    }
+  }
+},

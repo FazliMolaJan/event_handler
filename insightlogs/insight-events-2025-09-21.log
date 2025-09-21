@@ -1,0 +1,201 @@
+{
+  "timestamp": "2025-09-21T06:30:59.517Z",
+  "receivedAt": "2025-09-21T06:30:59.522Z",
+  "event": {
+    "method": "OnEventNotify",
+    "params": {
+      "sendTime": "2025-09-21T10:31:00+04:00",
+      "ability": "event_face_match",
+      "events": [
+        {
+          "eventId": "0D8DF8E7090B4BD78729D3E7F3B8F83D",
+          "srcIndex": "187",
+          "srcType": "camera",
+          "srcName": "Shees-EXIT",
+          "eventType": 131659,
+          "status": 0,
+          "happenTime": "2025-09-21T10:31:00+04:00",
+          "data": {
+            "dataType": "faceMatch",
+            "alarmResult": {
+              "faces": {
+                "identify": {
+                  "candidate": {
+                    "human_id": "-1",
+                    "blacklist_id": "-1",
+                    "human_data": {
+                      "face_pic_url": ""
+                    },
+                    "reserve_field": {
+                      "name": ""
+                    },
+                    "similarity": 0
+                  }
+                },
+                "URL": "Dev://picture/Streaming/tracks/203/?name=ch00002_00000001593068349593600249408&size=249408&DEVICE=6&TYPE=0&VSM=0",
+                "faceRect": {
+                  "height": 0.12800000607967377,
+                  "width": 0.07199999690055847,
+                  "x": 0.05400000140070915,
+                  "y": 0.4129999876022339
+                },
+                "age": {
+                  "ageGroup": 6
+                },
+                "gender": {
+                  "value": 2
+                },
+                "temperature": {
+                  "temperatureData": 0,
+                  "temperatureStatus": -1
+                },
+                "mask": {
+                  "wearMaskStatus": 2
+                }
+              },
+              "targetAttrs": {
+                "cameraIndexCode": "187",
+                "faceTime": "2025-09-21T10:31:00+04:00"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "isHistory": 0
+  }
+},
+{
+  "timestamp": "2025-09-21T06:31:02.556Z",
+  "receivedAt": "2025-09-21T06:31:02.559Z",
+  "event": {
+    "method": "OnEventNotify",
+    "params": {
+      "sendTime": "2025-09-21T10:31:03+04:00",
+      "ability": "event_face_match",
+      "events": [
+        {
+          "eventId": "A70A38A9BC564F9987B9FEFAE6DA2B91",
+          "srcIndex": "187",
+          "srcType": "camera",
+          "srcName": "Shees-EXIT",
+          "eventType": 131659,
+          "status": 0,
+          "happenTime": "2025-09-21T10:31:03+04:00",
+          "data": {
+            "dataType": "faceMatch",
+            "alarmResult": {
+              "faces": {
+                "identify": {
+                  "candidate": {
+                    "human_id": "-1",
+                    "blacklist_id": "-1",
+                    "human_data": {
+                      "face_pic_url": ""
+                    },
+                    "reserve_field": {
+                      "name": ""
+                    },
+                    "similarity": 0
+                  }
+                },
+                "URL": "Dev://picture/Streaming/tracks/203/?name=ch00002_00000001593068379494400286672&size=286672&DEVICE=6&TYPE=0&VSM=0",
+                "faceRect": {
+                  "height": 0.14399999380111694,
+                  "width": 0.08500000089406967,
+                  "x": 0.8220000267028809,
+                  "y": 0.8519999980926514
+                },
+                "age": {
+                  "ageGroup": 6
+                },
+                "gender": {
+                  "value": 2
+                },
+                "temperature": {
+                  "temperatureData": 0,
+                  "temperatureStatus": -1
+                },
+                "mask": {
+                  "wearMaskStatus": 1
+                }
+              },
+              "targetAttrs": {
+                "cameraIndexCode": "187",
+                "faceTime": "2025-09-21T10:31:03+04:00"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "isHistory": 0
+  }
+},
+{
+  "timestamp": "2025-09-21T06:31:13.956Z",
+  "receivedAt": "2025-09-21T06:31:13.960Z",
+  "event": {
+    "method": "OnEventNotify",
+    "params": {
+      "sendTime": "2025-09-21T10:31:15+04:00",
+      "ability": "event_face_match",
+      "events": [
+        {
+          "eventId": "66EFBB2B631047D38A3669198120E6B5",
+          "srcIndex": "187",
+          "srcType": "camera",
+          "srcName": "Shees-EXIT",
+          "eventType": 131659,
+          "status": 0,
+          "happenTime": "2025-09-21T10:31:15+04:00",
+          "data": {
+            "dataType": "faceMatch",
+            "alarmResult": {
+              "faces": {
+                "identify": {
+                  "candidate": {
+                    "human_id": "-1",
+                    "blacklist_id": "-1",
+                    "human_data": {
+                      "face_pic_url": ""
+                    },
+                    "reserve_field": {
+                      "name": ""
+                    },
+                    "similarity": 0
+                  }
+                },
+                "URL": "Dev://picture/Streaming/tracks/203/?name=ch00002_00000001593068417587200263696&size=263696&DEVICE=6&TYPE=0&VSM=0",
+                "faceRect": {
+                  "height": 0.12999999523162842,
+                  "width": 0.0729999989271164,
+                  "x": 0.20600000023841858,
+                  "y": 0.4440000057220459
+                },
+                "age": {
+                  "ageGroup": 6
+                },
+                "gender": {
+                  "value": 0
+                },
+                "temperature": {
+                  "temperatureData": 0,
+                  "temperatureStatus": -1
+                },
+                "mask": {
+                  "wearMaskStatus": 2
+                }
+              },
+              "targetAttrs": {
+                "cameraIndexCode": "187",
+                "faceTime": "2025-09-21T10:31:15+04:00"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "isHistory": 0
+  }
+},
